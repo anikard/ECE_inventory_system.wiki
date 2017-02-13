@@ -7,3 +7,10 @@ The database is composed of models (found in /server/controllers), and the datab
 To find out what technologies are in use, check the Technologies Guide.
 
 To see how the project is deployed, check our Deployment Guide.  
+
+
+
+
+
+
+

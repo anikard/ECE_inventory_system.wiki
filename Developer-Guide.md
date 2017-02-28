@@ -6,7 +6,7 @@ The database is composed of models (found in /server/controllers), and the datab
 
 To find out what technologies are in use, check the Technologies Guide.
 
-To see how the project is deployed, check our Deployment Guide.  
+To see how the project is deployed from a technical standpoint, check our [Deployment Guide](https://github.com/anikard/ECE_inventory_system/blob/ea89/README.md) located in our README file for the project.  
 
 
 

@@ -2,7 +2,7 @@ For this project, we use a fairly basic MEAN.js template. For the new dev who do
 
 The code can be divided up to the client side and the server side, and the middleware in the config folders. The system is configured mainly as follows: server.js in root listens on a port, and when a request comes, it is routed through ~~routes.js in config folder~~ various middleware in backend as opposed to a single routes.js file (**Version 2 update**). For either GET or POST HTTP requests, the router redirects it to the necessary controller (found in /server/controllers) associated with the request. For GET requests, the controller returns a HTML page (found in client), and for POST requests, the controller uses functions that manipulate the state of the database.
 
-The database is composed of models (found in /server/controllers), and the database access is done through mongoose package. For a full layout of the models and database architecture used in the project, check [these database tables.](https://github.com/anikard/ECE_inventory_system/blob/master/database_tables.md)
+The database is composed of models (found in /server/controllers), and the database access is done through mongoose package. For a full layout of the models and database architecture used in the project, check [these database tables.](https://github.com/anikard/ECE_inventory_system/blob/master/database_tables.md) (Database tables have been updated for version 2)
 
 The divide between front-end and back-end can also be seen from the network API, and the associated [API Guide](https://github.com/anikard/ECE_inventory_system/blob/master/client/APIDoc.pdf). The new developer is encouraged to fully read the API guide to see what methods are available.
 

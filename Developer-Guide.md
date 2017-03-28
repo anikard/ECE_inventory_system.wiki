@@ -16,3 +16,5 @@ To see how the project is deployed from a technical standpoint, check our [Deplo
 * Contribute by forking and making pull requests onto the main branch
 
 The developer joining the team is then encouraged to contribute to the development by creating their own branch in the GitHub repository to which this wiki belongs to. Since this is a web-based development project, many development environments are suitable, though our current team has used simple text editors such as Sublime and Vim. Since the setting instructions are given for a UNIX terminal, a UNIX based dev environment (such as a Mac or preferably Linux) is suggested. The project is officially supported for Ubuntu 14.  
+
+Currently, the project is on its third evolution, and it can support multiple features such as scheduled emails, loans, backups and bulk import.

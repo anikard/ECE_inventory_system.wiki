@@ -6,6 +6,8 @@ The database is composed of models (found in /server/controllers), and the datab
 
 The divide between front-end and back-end can also be seen from the network API, and the associated [API Guide](https://github.com/anikard/ECE_inventory_system/blob/master/client/APIDoc.pdf). The new developer is encouraged to fully read the API guide to see what methods are available.
 
+**Instructions to configure/build a development environment**
+
 To see how the project is deployed from a technical standpoint, check our [Deployment Guide](https://github.com/anikard/ECE_inventory_system/blob/ea89/README.md) located in our README file for the project. Independently of the deployment guide, here is a high overview on how the system is installed:
 * Setup an operating system that supports MEAN stack (The current development team uses mainly Macintosh machines, though the code has been tested in Ubuntu 14, and Windows 8)
 * Install MongoDB
